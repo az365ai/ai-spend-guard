@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spendguard"
+version = "0.1.0"
+description = "Provider-neutral cost guardrails for AI agents: budget, loop circuit breaker, and call ceiling, enforced pre-flight."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Alex Pechenizkiy" }]
+keywords = ["llm", "ai-agents", "cost", "finops", "guardrails", "anthropic", "openai", "azure"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/az365ai/ai-spend-guard"
+
+[tool.setuptools.packages.find]
+include = ["spendguard*"]
